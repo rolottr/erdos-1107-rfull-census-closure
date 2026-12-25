@@ -1,0 +1,327 @@
+{
+  "problem": 1107,
+  "definition": "A positive integer n is a miss for parameter r if n cannot be written as a sum of at most r+1 r-powerful (r-full) integers (1 included, repetitions allowed).",
+  "solid_interval_closures": [
+    {
+      "r": 7,
+      "M_direct": 20000000000,
+      "L_solid_Sr": 2661542162,
+      "solid_width_W": 17338457838,
+      "a_K": 352638738432,
+      "max_gap_le_a_K": 12576964608,
+      "proven_no_new_exceptions_up_to": 372638738432,
+      "beat_factor_vs_4e10": 9.32
+    },
+    {
+      "r": 8,
+      "M_direct": 20000000000,
+      "L_solid_Sr": 13735521361,
+      "solid_width_W": 6264478639,
+      "a_K": 144627327488,
+      "max_gap_le_a_K": 5997321537,
+      "proven_no_new_exceptions_up_to": 164627327488,
+      "beat_factor_vs_4e10": 4.12
+    }
+  ],
+  "direct_dual_verified_censuses": [
+    {
+      "r": 7,
+      "X": 20000000000,
+      "rfull_count": 235,
+      "t_a_s": 56.885,
+      "t_b_s": 66.008,
+      "layer_r_last_miss": 2661542161,
+      "checkpoints": [
+        {
+          "C": 100000000,
+          "misses": 274426,
+          "last_miss": 41892928,
+          "xor": "45d90df662442a4d",
+          "sum": "4590ba9686ad81df"
+        },
+        {
+          "C": 1000000000,
+          "misses": 274426,
+          "last_miss": 41892928,
+          "xor": "09444e1b49309e15",
+          "sum": "4e6e91ae34fd4d5b"
+        },
+        {
+          "C": 10000000000,
+          "misses": 274426,
+          "last_miss": 41892928,
+          "xor": "d9792b362cd23744",
+          "sum": "f2d2822bc4d13b1e"
+        },
+        {
+          "C": 20000000000,
+          "misses": 274426,
+          "last_miss": 41892928,
+          "xor": "0bb3f323b3b84828",
+          "sum": "968627fd272f551c"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "X": 20000000000,
+      "rfull_count": 156,
+      "t_a_s": 46.544,
+      "t_b_s": 52.295,
+      "layer_r_last_miss": 13735521360,
+      "checkpoints": [
+        {
+          "C": 100000000,
+          "misses": 1887385,
+          "last_miss": 99954776,
+          "xor": "1c0c903e02e39ff5",
+          "sum": "49093b1e8db4aec1"
+        },
+        {
+          "C": 1000000000,
+          "misses": 1887714,
+          "last_miss": 240831313,
+          "xor": "2a45d13931af7ac1",
+          "sum": "91368e9099c0f4b5"
+        },
+        {
+          "C": 10000000000,
+          "misses": 1887714,
+          "last_miss": 240831313,
+          "xor": "fa78b414544dd390",
+          "sum": "359a7f0e2994e278"
+        },
+        {
+          "C": 20000000000,
+          "misses": 1887714,
+          "last_miss": 240831313,
+          "xor": "28b26c01cb27acfc",
+          "sum": "d94e24df8bf2fc76"
+        }
+      ]
+    },
+    {
+      "r": 9,
+      "X": 20000000000,
+      "rfull_count": 107,
+      "t_a_s": 38.321,
+      "t_b_s": 43.699,
+      "layer_r_last_miss": 19999908698,
+      "checkpoints": [
+        {
+          "C": 100000000,
+          "misses": 12661967,
+          "last_miss": 99999999,
+          "xor": "d540980f30b2d1f1",
+          "sum": "437ec80d9a18b1b9"
+        },
+        {
+          "C": 1000000000,
+          "misses": 13078580,
+          "last_miss": 999668820,
+          "xor": "1feb6915f369745f",
+          "sum": "bc164ad874973f3d"
+        },
+        {
+          "C": 10000000000,
+          "misses": 13078977,
+          "last_miss": 1916236298,
+          "xor": "0b9cfc7a2ff54e61",
+          "sum": "7d0148a92501c839"
+        },
+        {
+          "C": 20000000000,
+          "misses": 13078977,
+          "last_miss": 1916236298,
+          "xor": "d956246fb09f310d",
+          "sum": "20b4ee7a875fe237"
+        }
+      ]
+    },
+    {
+      "r": 11,
+      "X": 30000000000,
+      "rfull_count": 61,
+      "t_a_s": 52.929,
+      "t_b_s": 63.597,
+      "checkpoints": [
+        {
+          "C": 100000000,
+          "misses": 79582917,
+          "last_miss": 100000000,
+          "xor": "3934fc6a867df4e5",
+          "sum": "f1b72039fbb0c3cb"
+        },
+        {
+          "C": 1000000000,
+          "misses": 412557594,
+          "last_miss": 999999993,
+          "xor": "ef26d2a82b212105",
+          "sum": "726f625bac901815"
+        },
+        {
+          "C": 10000000000,
+          "misses": 653300101,
+          "last_miss": 9999999626,
+          "xor": "e22446ba0672ed58",
+          "sum": "c40c7e3ec096605e"
+        },
+        {
+          "C": 30000000000,
+          "misses": 655011983,
+          "last_miss": 29999862642,
+          "xor": "d62949fc66d9a79d",
+          "sum": "c8c580666aa2e02f"
+        }
+      ]
+    },
+    {
+      "r": 12,
+      "X": 30000000000,
+      "rfull_count": 46,
+      "t_a_s": 41.432,
+      "t_b_s": 50.36,
+      "checkpoints": [
+        {
+          "C": 100000000,
+          "misses": 92498233,
+          "last_miss": 100000000,
+          "xor": "da3ea1b32e4f4bc4",
+          "sum": "bea6346437fa3436"
+        },
+        {
+          "C": 1000000000,
+          "misses": 724186565,
+          "last_miss": 1000000000,
+          "xor": "e238649cf5b70e3f",
+          "sum": "fc1fb5741ae7b355"
+        },
+        {
+          "C": 10000000000,
+          "misses": 3244545130,
+          "last_miss": 9999999995,
+          "xor": "e4cd7769ee1ea2d2",
+          "sum": "62a5731246ada59e"
+        },
+        {
+          "C": 30000000000,
+          "misses": 4071307740,
+          "last_miss": 29999999993,
+          "xor": "12b4b0a45351b963",
+          "sum": "f2920f55b0c4cca9"
+        }
+      ]
+    },
+    {
+      "r": 13,
+      "X": 30000000000,
+      "rfull_count": 36,
+      "t_a_s": 41.094,
+      "t_b_s": 43.887,
+      "checkpoints": [
+        {
+          "C": 100000000,
+          "misses": 97805813,
+          "last_miss": 100000000,
+          "xor": "e49e3a2795989783",
+          "sum": "3e96af6c2a8d52bd"
+        },
+        {
+          "C": 1000000000,
+          "misses": 913953445,
+          "last_miss": 1000000000,
+          "xor": "f84bb75c1a74947b",
+          "sum": "a2c368c1993bc6cd"
+        },
+        {
+          "C": 10000000000,
+          "misses": 7005509981,
+          "last_miss": 9999999996,
+          "xor": "e88431795ad7e894",
+          "sum": "eb50f4f8b711c230"
+        },
+        {
+          "C": 30000000000,
+          "misses": 14573107791,
+          "last_miss": 30000000000,
+          "xor": "a4446c6112aec2b1",
+          "sum": "0f4aa32b37b16b39"
+        }
+      ]
+    },
+    {
+      "r": 14,
+      "X": 30000000000,
+      "rfull_count": 31,
+      "t_a_s": 40.279,
+      "t_b_s": 43.432,
+      "checkpoints": [
+        {
+          "C": 100000000,
+          "misses": 99458885,
+          "last_miss": 100000000,
+          "xor": "dccf2e8f00738e4d",
+          "sum": "94cf9363b32ce6fb"
+        },
+        {
+          "C": 1000000000,
+          "misses": 971660451,
+          "last_miss": 1000000000,
+          "xor": "12dc3767115dce27",
+          "sum": "8daceaeb9f3dea69"
+        },
+        {
+          "C": 10000000000,
+          "misses": 9062478524,
+          "last_miss": 9999999996,
+          "xor": "8e411d93bee5af6d",
+          "sum": "13c757f1578ae40d"
+        },
+        {
+          "C": 30000000000,
+          "misses": 23863202075,
+          "last_miss": 30000000000,
+          "xor": "08c9c9d6a28a7b5b",
+          "sum": "2945926237ca3e11"
+        }
+      ]
+    },
+    {
+      "r": 15,
+      "X": 30000000000,
+      "rfull_count": 28,
+      "t_a_s": 35.768,
+      "t_b_s": 37.259,
+      "checkpoints": [
+        {
+          "C": 100000000,
+          "misses": 99872685,
+          "last_miss": 100000000,
+          "xor": "f92d3adee4ed9aa4",
+          "sum": "481b2eb98ee3626a"
+        },
+        {
+          "C": 1000000000,
+          "misses": 992581795,
+          "last_miss": 1000000000,
+          "xor": "3de3fef8921365b9",
+          "sum": "0285b2df670b760d"
+        },
+        {
+          "C": 10000000000,
+          "misses": 9671400094,
+          "last_miss": 10000000000,
+          "xor": "0477a2f71c897daa",
+          "sum": "482c4fe4d9af908a"
+        },
+        {
+          "C": 30000000000,
+          "misses": 28288980685,
+          "last_miss": 29999999999,
+          "xor": "65ab4d9bbc2d2cbc",
+          "sum": "a6f539f3e963e09a"
+        }
+      ]
+    }
+  ]
+}
